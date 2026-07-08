@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6t0270/v1
+canonical_location: https://kanripo.org/bkk/KR6t0270/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0270_001.yaml, hash: 'sha256:5c746f3ffe2a120bcba82a328f6fa35364c9f98fbd75b344b5f63e2a785f3957'}
+  - {seq: 2, filename: KR6t0270_002.yaml, hash: 'sha256:170e94d7d5f91fdbaf8233b8c62588729de77e70648cfda191501849573eeb55'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0270_001.markers.yaml, hash: 'sha256:7da44c600b69de079d002f3cc36ad2a57bb98db9d3c48a088e01be28b5c78a38'}
+  - {seq: 2, role: markers, filename: assets/KR6t0270_002.markers.yaml, hash: 'sha256:a7bdf62ea3e395b8bd44dc080041b877b3eb7b92d8d2954a2c95e53543795eaa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 16297
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 24931
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0270_T_002-0116c02.h.2
+    span:
+    - body
+    - 0
+    - 24931
+  label: 永源寂室和尚語下
+  type: section
+  level: 2
+metadata:
+  title: 永源寂室和尚語録
+  identifiers:
+    krp: KR6t0270
+    canon: T
+    vol: '81'
+    'no': '2564'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0270.xml
+  edition:
+    short: bkk
+hash: sha256:306febbaab65e573c9775c0fd66ce6fcc7dacc9c7fe64ce886ab93c4f35ad83f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
